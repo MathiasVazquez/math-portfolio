@@ -1,0 +1,771 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: #333;
+}
+
+.container {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 40px;
+    max-width: 90vw;
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* asegurar que contenidos largos no rompan diseño */
+input[type="text"],
+input[type="password"],
+input[type="number"] {
+    word-break: break-all;
+    overflow-wrap: break-word;
+}
+
+/* ================= HEADER ================= */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #e8e8e8;
+}
+
+.header-title {
+    display: flex;
+    flex-direction: column;
+}
+
+h1 {
+    color: #1a1a1a;
+    font-size: 24px;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.subtitle {
+    color: #666;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+h2 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.user-info {
+    background-color: #f9f9f9;
+    padding: 10px 16px;
+    border-radius: 6px;
+    color: #555;
+    font-weight: 500;
+    font-size: 14px;
+    border: 1px solid #e8e8e8;
+}
+
+/* ================= FORMULARIOS ================= */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="number"] {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 5px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    background-color: #fafafa;
+}
+
+input:focus {
+    outline: none;
+    border-color: #2c3e50;
+    background-color: white;
+    box-shadow: 0 0 0 3px rgba(44, 62, 80, 0.1);
+}
+
+button {
+    width: 100%;
+    padding: 12px 16px;
+    margin-top: 10px;
+    background-color: #2c3e50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+button:hover {
+    background-color: #1a252f;
+    transform: translateY(-1px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+.btn-secondary {
+    background-color: #666;
+}
+
+.btn-secondary:hover {
+    background-color: #4a4a4a;
+}
+
+/* ================= NAV LINKS ================= */
+
+.nav-links {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    flex: 1;
+    min-width: 130px;
+    padding: 12px 16px;
+    background-color: #f5f5f5;
+    color: #2c3e50;
+    text-decoration: none;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: 500;
+    font-size: 14px;
+    transition: all 0.3s;
+    border: 1px solid #ddd;
+}
+
+.nav-links a:hover {
+    background-color: #e8e8e8;
+    border-color: #2c3e50;
+}
+
+.logout-btn,
+.cancel-btn {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+}
+
+.logout-btn:hover,
+.cancel-btn:hover {
+    background-color: #c0392b;
+}
+
+/* ================= TABLA ================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    border-radius: 6px;
+    overflow: hidden;
+    table-layout: fixed;
+}
+
+th {
+    background-color: #2c3e50;
+    color: white;
+    padding: 15px;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+td {
+    padding: 14px 15px;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 14px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+tbody tr:hover {
+    background-color: #f9f9f9;
+}
+
+/* ================= BOTÓN ELIMINAR ================= */
+
+.btn-eliminar {
+    background-color: #e74c3c;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+
+.btn-eliminar:hover {
+    background-color: #c0392b;
+}
+
+/* ================= ALERTAS Y SECCIONES ================= */
+
+.alert {
+    padding: 14px 16px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    border-left: 4px solid #e74c3c;
+    background-color: #fef5f5;
+    color: #c0392b;
+    font-size: 14px;
+}
+
+.alert-info {
+    border-left-color: #3498db;
+    background-color: #f5f9fc;
+    color: #2c3e50;
+}
+
+.warning-box {
+    background-color: #fff8f0;
+    border: 1px solid #f5dce3;
+    border-radius: 6px;
+    padding: 16px;
+    margin: 20px 0;
+    color: #d32f2f;
+    font-weight: 500;
+}
+
+.info-section {
+    background-color: #f5f5f5;
+    padding: 16px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    border-left: 4px solid #2c3e50;
+}
+
+.info-section h3 {
+    margin-bottom: 10px;
+    color: #2c3e50;
+    font-size: 14px;
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.info-label {
+    color: #666;
+    font-weight: 500;
+}
+
+.info-value {
+    color: #333;
+    font-weight: 600;
+}
+
+/* ================= FIX SOLICITADO ================= */
+
+/* Desktop: mostrar icono + texto */
+.responsive-table thead th {
+    text-align: left;
+    font-size: 14px;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.th-icon {
+    margin-right: 8px;
+    font-size: 16px;
+}
+
+.th-text {
+    display: inline;
+}
+
+/* Mobile: solo iconos */
+@media (max-width: 520px) {
+    .responsive-table thead th .th-text {
+        display: none;
+    }
+
+    .responsive-table thead th {
+        text-align: center;
+        font-size: 18px;
+        line-height: 1;
+    }
+
+    .th-icon {
+        margin-right: 0;
+        font-size: 18px;
+    }
+}
+/* ================================
+   FIX PRO: tabla espectacular
+   ================================ */
+
+/* 1) En desktop NO uses fixed layout (rompe montos/fechas) */
+table {
+  table-layout: auto !important;
+}
+
+/* 2) Asegurar que monto/fecha/usuario NO se rompan en letras */
+.responsive-table td.col-monto .cell-value,
+.responsive-table td.col-fecha .cell-value,
+.responsive-table td.col-usuario .cell-value {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Montos: números alineados y más “finos” */
+.responsive-table td.col-monto .cell-value {
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}
+
+/* 3) Anchos razonables en pantallas grandes */
+@media (min-width: 700px) {
+  .responsive-table th.col-monto, .responsive-table td.col-monto { width: 28%; }
+  .responsive-table th.col-fecha, .responsive-table td.col-fecha { width: 22%; }
+  .responsive-table th.col-usuario, .responsive-table td.col-usuario { width: 25%; }
+  .responsive-table th.col-acciones, .responsive-table td.col-acciones { width: 25%; }
+
+  .responsive-table td.col-acciones .btn-eliminar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+  }
+}
+
+/* 4) MÓVIL: convertir filas en tarjetas y ocultar el header */
+@media (max-width: 520px) {
+  .responsive-table thead { display: none !important; }
+
+  .responsive-table,
+  .responsive-table tbody,
+  .responsive-table tr {
+    display: block;
+    width: 100%;
+  }
+
+  .responsive-table tr {
+    background: #fff;
+    border: 1px solid #eef0f2;
+    border-radius: 12px;
+    padding: 12px;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  }
+
+  .responsive-table td {
+    display: grid;
+    grid-template-columns: 36px 1fr;
+    gap: 10px;
+    align-items: center;
+    padding: 10px 6px;
+    border-bottom: 1px solid #f2f3f5;
+  }
+
+  .responsive-table td:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  /* etiqueta (icono) */
+  .responsive-table td::before {
+    content: attr(data-label);
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.85;
+  }
+
+  /* valores: que NO se corten horrible */
+  .responsive-table td .cell-value {
+    white-space: normal;
+    overflow: visible;
+    text-overflow: unset;
+    word-break: normal;
+    overflow-wrap: anywhere;
+    font-size: 14px;
+  }
+
+  /* Monto destacado */
+  .responsive-table td.col-monto .cell-value {
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Acciones: botón a ancho completo */
+  .responsive-table td.col-acciones {
+    grid-template-columns: 1fr;
+    padding-top: 12px;
+  }
+
+  .responsive-table td.col-acciones::before {
+    content: "";
+    display: none;
+  }
+
+  .responsive-table td.col-acciones .action-cell {
+    width: 100%;
+    display: flex;
+    justify-content: stretch;
+  }
+
+  .responsive-table td.col-acciones .btn-eliminar {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 14px;
+  }
+}
+/* ===== FIX: montos grandes visibles ===== */
+
+/* En desktop: que el monto no se recorte, y se alinee bonito */
+@media (min-width: 700px) {
+  .responsive-table td.col-monto .cell-value {
+    overflow: visible;
+    text-overflow: unset;
+    white-space: nowrap;      /* sigue prolijo en una línea */
+  }
+}
+
+/* En móvil: permitir que el monto se vea COMPLETO */
+@media (max-width: 520px) {
+  .responsive-table td.col-monto .cell-value {
+    white-space: normal !important;  /* permite salto de línea */
+    overflow: visible !important;
+    text-overflow: unset !important;
+    word-break: break-word;
+    overflow-wrap: anywhere;
+  }
+}
+/* =========================================
+   MEJORA: menos padding + responsive hasta 768px
+   Pegá esto al FINAL del CSS
+   ========================================= */
+
+/* 1) Ajuste general de paddings en pantallas medianas/chicas */
+@media (max-width: 768px) {
+  body { padding: 12px; }
+
+  .container { 
+    padding: 16px;          /* antes 40px, era demasiado */
+    border-radius: 10px;
+  }
+
+  .header { 
+    margin-bottom: 16px; 
+    padding-bottom: 12px; 
+  }
+
+  h1 { font-size: 20px; }
+  h2 { font-size: 16px; margin-bottom: 12px; }
+
+  .user-info { 
+    padding: 8px 10px; 
+    font-size: 13px; 
+  }
+}
+
+/* 2) Activar modo “tarjetas” hasta 768px (no solo 520px) */
+@media (max-width: 768px) {
+  .responsive-table thead { display: none !important; }
+
+  .responsive-table,
+  .responsive-table tbody,
+  .responsive-table tr {
+    display: block;
+    width: 100%;
+  }
+
+  .responsive-table tr {
+    background: #fff;
+    border: 1px solid #eef0f2;
+    border-radius: 12px;
+    padding: 10px;          /* menos padding */
+    margin-bottom: 10px;    /* menos separación */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  }
+
+  .responsive-table td {
+    display: grid;
+    grid-template-columns: 34px 1fr; /* etiqueta más angosta */
+    gap: 8px;
+    align-items: center;
+    padding: 8px 4px;              /* menos padding */
+    border-bottom: 1px solid #f2f3f5;
+  }
+
+  .responsive-table td:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .responsive-table td::before {
+    content: attr(data-label);
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.85;
+  }
+
+  .responsive-table td .cell-value {
+    font-size: 14px;
+    white-space: normal;
+    overflow: visible;
+    text-overflow: unset;
+    overflow-wrap: anywhere;
+  }
+
+  /* Monto destacado y visible completo */
+  .responsive-table td.col-monto .cell-value {
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Acciones: botón ocupa todo el ancho */
+  .responsive-table td.col-acciones {
+    grid-template-columns: 1fr;
+    padding-top: 10px;
+  }
+
+  .responsive-table td.col-acciones::before { display: none; }
+
+  .responsive-table td.col-acciones .action-cell {
+    width: 100%;
+    display: flex;
+  }
+
+  .responsive-table td.col-acciones .btn-eliminar {
+    width: 100%;
+    padding: 10px 12px;   /* menos alto */
+    border-radius: 10px;
+    text-align: center;
+    font-size: 14px;
+  }
+}
+
+/* 3) Opcional: nav-links más compactos en móvil/tablet */
+@media (max-width: 768px) {
+  .nav-links { gap: 10px; margin-top: 16px; }
+  .nav-links a { padding: 10px 12px; font-size: 13px; }
+}
+/* ======================================================
+   FIX: desde 769px NO horizontal scroll (siempre responsivo)
+   Pegá al FINAL del CSS
+   ====================================================== */
+
+@media (min-width: 769px) {
+  /* El contenedor no debería forzar scroll horizontal */
+  .container { overflow-x: hidden; }
+
+  /* La tabla ocupa el ancho disponible y ajusta columnas */
+  .responsive-table {
+    width: 100%;
+    table-layout: fixed;   /* clave: evita que la tabla se agrande */
+  }
+
+  /* Reglas para que el contenido no ensanche columnas */
+  .responsive-table th,
+  .responsive-table td {
+    overflow: hidden;
+  }
+
+  /* Fecha y usuario: una sola línea con ellipsis (no agranda tabla) */
+  .responsive-table td.col-fecha .cell-value,
+  .responsive-table td.col-usuario .cell-value {
+    display: block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  /* Monto: que se vea completo pero sin ensanchar (si es gigante, baja línea) */
+  .responsive-table td.col-monto .cell-value {
+    display: block;
+    white-space: normal;        /* permite salto de línea */
+    overflow-wrap: anywhere;    /* nunca causa scroll */
+    font-variant-numeric: tabular-nums;
+    font-weight: 800;
+  }
+
+  /* Acciones: botón sin romper layout */
+  .responsive-table td.col-acciones {
+    white-space: nowrap;
+  }
+
+  .responsive-table td.col-acciones .btn-eliminar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 100%;
+    white-space: nowrap;
+  }
+}
+/* =========================================
+   Botones en columna desde 768px hacia abajo
+   ========================================= */
+
+@media (max-width: 768px) {
+
+  .nav-links {
+    flex-direction: column;   /* uno debajo del otro */
+    gap: 12px;
+  }
+
+  .nav-links a {
+    flex: none;               /* que no intenten dividir espacio */
+    width: 100%;              /* ocupan todo el ancho */
+  }
+}
+/* =========================================
+   BOTONES MÁS ALTOS EN TELÉFONOS
+   ========================================= */
+
+@media (max-width: 600px) {
+
+  .nav-links {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .nav-links a {
+    width: 100%;
+    padding: 16px 18px;     /* más alto */
+    font-size: 15px;        /* un poco más grande */
+    border-radius: 12px;    /* más moderno */
+    font-weight: 600;
+  }
+
+  /* efecto más “app” */
+  .nav-links a:active {
+    transform: scale(0.98);
+  }
+}
+/* =========================================
+   MÁS ALTURA DEL CONTAINER EN TELÉFONOS
+   ========================================= */
+
+@media (max-width: 600px) {
+
+  body {
+    align-items: flex-start;   /* ya no centrado vertical */
+    padding-top: 20px;
+  }
+
+  .container {
+    min-height: 60vh;          /* ocupa casi toda la pantalla */
+    padding: 20px;
+  }
+
+}
+/* =========================================
+   CONTAINER PROPORCIONAL EN TELÉFONOS
+   ========================================= */
+
+@media (max-width: 600px) {
+
+  body {
+    align-items: center;   /* vuelve a centrarse verticalmente */
+    padding: 0;
+  }
+
+  .container {
+    min-height: 70vh;      /* altura proporcional */
+    margin: 20px 0;        /* espacio equilibrado arriba y abajo */
+    padding: 20px;
+  }
+
+}
+/* =========================================
+   CONTENIDO PROPORCIONAL DENTRO DEL CONTAINER
+   ========================================= */
+
+@media (max-width: 600px) {
+
+  .container {
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* distribuye arriba y abajo */
+  }
+
+  /* Agrupamos el contenido principal arriba */
+  .container > h2,
+  .container > table {
+    margin-bottom: 20px;
+  }
+
+}
+/* =========================================
+   CONTENIDO CENTRADO CON ESPACIO ARRIBA Y ABAJO
+   ========================================= */
+
+@media (max-width: 600px) {
+
+  body {
+    align-items: center;
+    padding: 0;
+  }
+
+  .container {
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   /* centra todo el bloque */
+    padding: 24px 20px;
+  }
+
+  /* Separación interna natural */
+  .header {
+    margin-bottom: 20px;
+  }
+
+  table {
+    margin: 20px 0;
+  }
+
+  .nav-links {
+    margin-top: 20px;
+  }
+
+}

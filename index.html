@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a0c0f" />
+  <meta name="description" content="Mathias Aarón Vázquez Núñez — Desarrollador Full Stack. Integraciones CRM/ERP, ecosistema Zoho y automatización de procesos. Proyectos con demos interactivas." />
+  <meta property="og:title" content="Mathias Vázquez — Desarrollador Full Stack" />
+  <meta property="og:description" content="Aplicaciones web, integraciones CRM/ERP y automatización. Proyectos que se pueden probar." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0c0f'/%3E%3Ctext x='16' y='21' font-family='Arial' font-weight='700' font-size='13' text-anchor='middle' fill='%23c6f35e'%3EMV%3C/text%3E%3C/svg%3E" />
+  <title>Mathias Vázquez — Desarrollador Full Stack</title>
+  <script>try{if(localStorage.getItem('mv-theme')==='light')document.documentElement.classList.add('light')}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#inicio" aria-label="Mathias Vázquez, ir al inicio"><span class="brand-mark">MV</span><span class="brand-name">Mathias Vázquez</span></a>
+    <nav class="desktop-nav" aria-label="Navegación principal">
+      <a href="#proyectos">Proyectos</a><a href="#sobre-mi">Perfil</a><a href="#experiencia">Experiencia</a><a href="#educacion">Educación</a><a href="#stack">Stack</a><a href="#contacto">Contacto</a>
+    </nav>
+    <div class="header-actions">
+      <button type="button" class="icon-btn cmd-btn" id="commandButton" aria-label="Buscar (Ctrl+K)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><kbd>Ctrl K</kbd></button>
+      <button type="button" class="icon-btn" id="themeToggle" aria-label="Cambiar tema"><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg></button>
+      <button type="button" class="icon-btn menu-btn" id="mobileMenuButton" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span></button>
+    </div>
+  </header>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Navegación móvil" hidden>
+    <a href="#proyectos">Proyectos</a><a href="#sobre-mi">Perfil</a><a href="#experiencia">Experiencia</a><a href="#educacion">Educación</a><a href="#stack">Stack</a><a href="#contacto">Contacto</a>
+  </nav>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="inicio" aria-labelledby="hero-name">
+      <figure class="hero-photo">
+        <img src="assets/mathias-perfil.jpg" alt="Fotografía de Mathias Aarón Vázquez Núñez, con camiseta gris y brazos cruzados" width="400" height="400" decoding="async" fetchpriority="high">
+      </figure>
+      <div class="hero-text">
+        <p class="kicker"><span class="status-dot" aria-hidden="true"></span>Asunción, Paraguay</p>
+        <h1 id="hero-name"><span class="hn-line">Mathias Aarón</span><span class="hn-line">Vázquez Núñez</span></h1>
+        <p class="hero-role">Desarrollador Full Stack <span aria-hidden="true">/</span> Integraciones CRM·ERP</p>
+        <p class="hero-intro">Desarrollo aplicaciones web, APKs, Ejecutables y soluciones empresariales, integrando plataformas como Zoho, SAP, Odoo y otros sistemas mediante APIs REST. Entre ellas integración de facturación electrónica, pasarela de pagos Bancard VPos 2.0 y tecnologías Full Stack. Estudiante de Ingeniería en Informática.</p>
+        <div class="hero-cta">
+          <a href="#proyectos" class="btn btn-primary">Probar proyectos <span aria-hidden="true">→</span></a>
+          <a href="assets/CV-Mathias-Vazquez.pdf" class="btn btn-line" download>Descargar CV <span aria-hidden="true">↓</span></a>
+        </div>
+        <ul class="hero-social" aria-label="Perfiles">
+          <li><a href="https://github.com/MathiasVazquez" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.linkedin.com/in/mathias-aar%C3%B3n-v%C3%A1zquez-n%C3%BA%C3%B1ez-82022a271/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></li>
+          <li><a href="mailto:mathvazq023@gmail.com">Correo <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+      <figure class="hero-visual hero-map" id="heroMap" aria-labelledby="heroMapCap">
+        <canvas aria-hidden="true"></canvas>
+        <div class="hm-nodes"></div>
+        <aside class="hm-panel" id="heroMapPanel" aria-live="polite"></aside>
+        <figcaption id="heroMapCap"><span>fig. 01</span> Tecnologías, proyectos e integraciones</figcaption>
+      </figure>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div class="marquee-track">
+      <span>Full Stack</span><i>/</i><span>Zoho One</span><i>/</i><span>APIs REST</span><i>/</i><span>Automatización</span><i>/</i><span>Facturación electrónica</span><i>/</i><span>Bancard</span><i>/</i><span>Django · Flask</span><i>/</i><span>React · Vue · Quasar</span><i>/</i>
+      <span>Full Stack</span><i>/</i><span>Zoho One</span><i>/</i><span>APIs REST</span><i>/</i><span>Automatización</span><i>/</i><span>Facturación electrónica</span><i>/</i><span>Bancard</span><i>/</i><span>Django · Flask</span><i>/</i><span>React · Vue · Quasar</span><i>/</i>
+      </div></div>
+
+    <!-- PROYECTOS -->
+    <section class="section projects" id="proyectos" aria-labelledby="projects-heading">
+      <header class="section-head reveal">
+        <span class="section-index">01</span>
+        <h2 id="projects-heading">Proyectos</h2>
+        <p>Siete sistemas que desarrollé. Cada uno de los proyectos tienen para probar una <strong>demo funcional</strong> con datos ficticios.</p>
+      </header>
+      <div class="project-controls reveal">
+        <div class="filters" role="group" aria-label="Filtrar proyectos">
+          <button class="filter on" data-filter="todos" aria-pressed="true">Todos <span>7</span></button>
+          <button class="filter" data-filter="empresarial" aria-pressed="false">Empresariales</button>
+          <button class="filter" data-filter="web" aria-pressed="false">Aplicaciones web</button>
+          <button class="filter" data-filter="personal" aria-pressed="false">Personales</button>
+        </div>
+        <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="projectSearch" type="search" placeholder="Buscar por nombre o tecnología" aria-label="Buscar proyectos por nombre o tecnología" /></label>
+      </div>
+      <div id="projectGrid" class="project-grid"></div>
+      <p id="projectCount" class="sr-only" aria-live="polite"></p>
+      <p class="footnote">Cada demo reproduce la interfaz del sistema original con datos ficticios.</p>
+    </section>
+
+    <!-- PERFIL -->
+    <section class="section about" id="sobre-mi" aria-labelledby="about-heading">
+      <header class="section-head reveal">
+        <span class="section-index">02</span>
+        <h2 id="about-heading">Perfil</h2>
+      </header>
+      <div class="about-grid">
+        <p class="about-lead reveal">Desarrollo aplicaciones, sistemas web y soluciones empresariales, desde la implementación de funcionalidades hasta la integración de sistemas y automatización de procesos.
+</p>
+        <div class="about-body reveal">
+          <p>Soy estudiante de Ingeniería en Informática y trabajo como Desarrollador e Implementador de Software en ProBusiness S.A., participando en proyectos de desarrollo Full Stack, integraciones CRM/ERP y soluciones dentro del ecosistema Zoho.</p>
+          <p>Mi experiencia incluye desarrollo con múltiples lenguajes de programación y frameworks, integraciones, consultoría, soporte técnico y capacitaciones.
+</p>
+        </div>
+        <ol class="focus reveal">
+          <li><span>01</span><strong>Desarrollo</strong><small>Backend · Frontend · Base de Datos</small></li>
+          <li><span>02</span><strong>Implementación</strong><small>Personalización y Soluciones Empresariales a Medida</small></li>
+          <li><span>03</span><strong>Integraciones</strong><small>APIs REST · Webhooks</small></li>
+          <li><span>04</span><strong>Automatización</strong><small>Zoho · Sistemas Empresariales</small></li>
+          <li><span>05</span><strong>Soporte Técnico</strong><small>Asistencia Presencial y en Remoto</small></li>
+          <li><span>06</span><strong>Resolución de Incidencias</strong><small>Identificación y Resolución de Errores</small></li>
+          <li><span>07</span><strong>Business Intelligence</strong><small>Reportes · Dashboards</small></li>
+          <li><span>08</span><strong>Despliegue</strong><small>Git · Vercel · Render · Netlify · CI/CD</small></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- EXPERIENCIA -->
+    <section class="section experience" id="experiencia" aria-labelledby="experience-heading">
+      <header class="section-head reveal">
+        <span class="section-index">03</span>
+        <h2 id="experience-heading">Experiencia</h2>
+        <p>Práctica profesional.</p>
+      </header>
+      <ol class="timeline">
+        <li class="reveal"><time>Feb — actualmente, 2026</time><div><h3>Desarrollador e Implementador de Software</h3><p class="org">ProBusiness S.A.</p><p>Desarrollo de aplicaciones, personalización de Zoho, automatizaciones con Deluge, integraciones CRM/ERP, facturación electrónica y bancard.</p><ul class="tags"><li>Zoho</li><li>Deluge</li><li>APIs REST</li><li>Full Stack</li></ul></div></li>
+        <li class="reveal"><time>Jun — Sep, 2023</time><div><h3>Pasante en Ingeniería de Software</h3><p class="org">Empresa unipersonal</p><p>Desarrollo y mantenimiento de interfaces web con React y Material UI, pruebas funcionales y corrección de errores.</p><ul class="tags"><li>React</li><li>Material UI</li><li>GitHub</li></ul></div></li>
+        <li class="reveal"><time>Ene — Sep, 2022</time><div><h3>Asistente remoto</h3><p class="org">Estudio Jurídico González Bogarín</p><p>Coordinación administrativa, preparación de informes y seguimiento de actividades.</p></div></li>
+    </section>
+
+    <!-- EDUCACIÓN -->
+    <section class="section experience" id="educacion" aria-labelledby="education-heading">
+      <header class="section-head reveal">
+        <span class="section-index">04</span>
+        <h2 id="education-heading">Educación</h2>
+        <p>Formación académica.</p>
+      </header>
+      <ol class="timeline">
+        <li class="reveal"><time>4to Año</time><div><h3>Ingeniería en Informática</h3><p class="org">Universidad del Cono Sur de las Américas [Ucsa]</p><p>Formación universitaria en en curso</p></div></li>
+        <li class="reveal"><time>40h - En Curso, 2026</time><div><h3>Curso de React y SpringBoot</h3><p class="org">[Udemy]</p><p>Desarrollo Full Stack de React y SpringBoot en curso</p></div></li>
+        <li class="reveal"><time>15h - 2024</time><div><h3>Curso de FrontEnd Developer</h3><p class="org">[Platzi]</p><p>Fundamentos de desarrollo web, HTML, CSS y diseño responsive.</p></div></li>
+        <li class="reveal"><time>2021 - 2023</time><div><h3>Técnico en Informática</h3><p class="org">Colegio Carlos Antonio López [CAL]</p><p>Formación técnica</p></div></li>
+    </section>
+
+    <!-- STACK -->
+    <section class="section stack" id="stack" aria-labelledby="stack-heading">
+      <header class="section-head reveal">
+        <span class="section-index">05</span>
+        <h2 id="stack-heading">Stack</h2>
+        <p>Herramientas que uso en proyectos reales.</p>
+      </header>
+      <div class="stack-grid">
+        <article class="stack-col reveal"><h3><span>a.</span> Lenguajes</h3><ul><li>Python</li><li>TypeScript</li><li>JavaScript</li><li>Java</li><li>SQL</li><li>Deluge</li><li>HTML · CSS</li></ul></article>
+        <article class="stack-col reveal"><h3><span>b.</span> Frameworks</h3><ul><li>Django</li><li>Flask</li><li>React</li><li>Vue.js</li><li>Quasar</li><li>Spring Boot</li><li>Material UI</li><li>Bootstrap</li></ul></article>
+        <article class="stack-col reveal"><h3><span>c.</span> Plataformas</h3><ul><li>Ecosistema Zoho</li><li>SAP</li><li>Odoo</li><li>Woztell</li><li>BotMaker</li><li>Sibila</li><li>Unify</li><li>WooCommerce</li></ul></article>
+        <article class="stack-col reveal"><h3><span>d.</span> Datos y despliegue</h3><ul><li>PostgreSQL</li><li>Supabase</li><li>APIs REST · Webhooks</li><li>Vercel · Render · Netlify</li><li>Git · GitHub</li><li>Postman</li></ul></article>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section contact" id="contacto" aria-labelledby="contact-heading">
+      <header class="section-head reveal"><span class="section-index">06</span><h2 id="contact-heading">Contacto</h2></header>
+      <div class="contact-body reveal">
+        <p class="contact-lead">Abierto a nuevas oportunidades y desafíos. Escribime.</p>
+        <a class="contact-mail" href="https://mail.google.com/mail/?view=cm&fs=1&to=mathvazq023@gmail.com" target="_blank" rel="noopener noreferrer">mathvazq023@gmail.com <span aria-hidden="true">↗</span></a>
+        <a class="contact-mail" href="https://wa.me/595976517898" target="_blank" rel="noopener noreferrer">+595 976 517898 <span aria-hidden="true">↗</span></a>
+        <div class="contact-actions">
+          <button id="copyEmail" class="btn btn-line" type="button">Copiar correo</button>
+          
+<button class="btn btn-line" id="copyPhone" type="button">
+  Copiar número
+</button>
+
+          <a class="btn btn-line" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/mathias-aar%C3%B3n-v%C3%A1zquez-n%C3%BA%C3%B1ez-82022a271/">LinkedIn ↗</a>
+          <a class="btn btn-line" target="_blank" rel="noopener noreferrer" href="https://github.com/MathiasVazquez">GitHub ↗</a>
+          <a class="btn btn-line" href="assets/CV-Mathias-Vazquez.pdf" download>CV en PDF ↓</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><span>© <span id="year">2026</span> Mathias Aarón Vázquez Núñez</span><a href="#" id="ricoButton">Rico...</a></footer>
+
+  <!-- Vista de proyecto -->
+  <dialog id="projectDialog" class="project-view" aria-labelledby="pvTitle">
+    <div class="pv-bar">
+      <div class="pv-id"><span id="pvIndex" class="pv-index"></span><h2 id="pvTitle"></h2><span id="pvCat" class="pv-cat"></span></div>
+      <a class="btn btn-primary btn-sm pv-demo-link" id="pvDemoLink" href="#">Probar demo <span aria-hidden="true">↗</span></a>
+      <div class="pv-nav">
+        <button class="icon-btn" id="pvPrev" aria-label="Proyecto anterior">←</button>
+        <button class="icon-btn" id="pvNext" aria-label="Proyecto siguiente">→</button>
+        <button class="icon-btn" id="pvClose" aria-label="Cerrar proyecto">✕</button>
+      </div>
+    </div>
+    <div class="pv-body">
+      <section id="pvInfo" class="pv-info"></section>
+    </div>
+  </dialog>
+
+  <dialog id="commandDialog" class="command" aria-label="Búsqueda rápida">
+    <div class="command-input"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="commandInput" type="text" role="combobox" aria-expanded="true" aria-controls="commandResults" aria-autocomplete="list" placeholder="Ir a sección, proyecto o demo…" autocomplete="off" /><kbd>Esc</kbd></div>
+    <div id="commandResults" class="command-results" role="listbox" aria-label="Resultados"></div>
+    <div class="command-foot"><span>↑ ↓ navegar</span><span>↵ abrir</span></div>
+  </dialog>
+
+  <div role="status" id="toast" class="toast" aria-live="polite"></div>
+
+
+<dialog id="ricoModal" class="rico-modal">
+  <button id="ricoClose" class="rico-close" type="button"
+          aria-label="Cerrar video">✕</button>
+
+  <video id="ricoVideo" controls playsinline preload="metadata">
+    <source src="assets/Rico.mp4" type="video/mp4">
+    Tu navegador no admite videos.
+  </video>
+</dialog>
+
+<style>
+  .rico-modal {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    padding: 0;
+    width: min(90vw, 650px);
+    max-height: 90vh;
+    border: 1px solid #333;
+    border-radius: 16px;
+    background: #0a0c0f;
+    overflow: hidden;
+    box-shadow: 0 20px 80px rgba(0,0,0,.7);
+  }
+
+  .rico-modal::backdrop {
+    background: rgba(0,0,0,.85);
+    backdrop-filter: blur(8px);
+  }
+
+  .rico-modal video {
+    display: block;
+    width: 100%;
+    max-height: 85vh;
+    object-fit: contain;
+  }
+
+  .rico-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 10;
+    width: 36px;
+    height: 36px;
+    border: 0;
+    border-radius: 50%;
+    color: white;
+    background: rgba(0,0,0,.75);
+    cursor: pointer;
+    font-size: 18px;
+  }
+</style>
+
+
+  <script src="js/content.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/hero.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

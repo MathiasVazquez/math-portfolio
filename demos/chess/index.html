@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Torneo de Ajedrez</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <link rel="stylesheet" href="../_shell/shell.css">
+    <!-- Original: Bootstrap 5.3.3 desde CDN. Aquí: subconjunto local equivalente (sin peticiones externas). -->
+    <link rel="stylesheet" href="bootstrap-min.css">
+    <style>
+        /* CSS propio del original, copiado tal cual (app.py:110-154) */
+        body { background: #f8f9fa; }
+        .container { max-width: 900px; margin-top: 40px; }
+        h1, h2, h3 { color: #343a40; }
+        .card { margin-bottom: 20px; }
+        .list-group-item { background: #fff; }
+        .form-inline { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+        .desempate-alert { background: #ffe3e3; border: 1px solid #ffb3b3; color: #b30000; }
+        .desempate-badge { background: #b30000 !important; }
+        .match-desempate { border: 2px solid #b30000; background: #fff6f6; }
+        .puesto-badge { background: #343a40 !important; }
+        .botones-contenedor { display: flex; gap: 10px; flex-wrap: nowrap; justify-content: start; }
+        .btn-iniciar-torneo { width: 100%; }
+        .btn-fijo { min-width: 140px; }
+        @media (max-width: 576px) {
+          .botones-contenedor { flex-direction: column; gap: 8px; }
+          .btn-iniciar-torneo, .btn-fijo { flex-grow: 0; width: 100% !important; min-width: unset; }
+          .container { margin-top: 10px; padding: 0 2px; }
+          h1 { font-size: 1.5rem; }
+          .card-header h2, .card-header h3 { font-size: 1rem; }
+          .form-inline { flex-direction: column; align-items: stretch; gap: 4px; }
+          .btn, .btn-sm, .form-control, .form-select { font-size: 0.95rem; }
+          .mb-3.d-flex.gap-2 { flex-direction: column !important; gap: 8px !important; }
+        }
+        /* Solo demo: en el original, padding 0 2px + márgenes negativos de .row desbordaban ~10px a 390px */
+        @media (max-width: 576px) { .container > .row { margin-left: 0; margin-right: 0; } .container > .row > * { padding-left: 0; padding-right: 0; } }
+        .nota-original { display: block; margin-top: 6px; font-size: .8rem; color: #7a3b3b; font-style: italic; }
+        .visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+        .list-group-item strong, .alert strong { overflow-wrap: anywhere; }
+    </style>
+</head>
+<body>
+<div class="container" id="app" aria-live="polite"></div>
+<script src="../_shell/shell.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

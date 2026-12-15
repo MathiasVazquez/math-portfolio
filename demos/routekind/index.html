@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>RouteKind — Demo</title>
+  <link rel="stylesheet" href="../_shell/shell.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="rk-layout" id="layout">
+    <aside class="rk-sidebar" id="sidebar" aria-label="Menú principal"></aside>
+    <div class="rk-main">
+      <header class="rk-header">
+        <button class="rk-icon-btn" id="menuBtn" aria-label="Mostrar u ocultar menú" aria-controls="sidebar"></button>
+        <span class="rk-flex"></span>
+        <div class="rk-pop-wrap">
+          <button class="rk-icon-btn" id="bellBtn" aria-label="Notificaciones" aria-expanded="false"></button>
+          <div class="rk-pop" id="bellPop" hidden><strong>Notificaciones</strong><p>No hay notificaciones pendientes.</p></div>
+        </div>
+        <div class="rk-pop-wrap">
+          <button class="rk-user" id="userBtn" aria-expanded="false"><span class="rk-avatar">A</span><span class="rk-user-txt"><strong>Administrador</strong><small>Administrador</small></span><span class="rk-chev" aria-hidden="true"></span></button>
+          <div class="rk-pop rk-menu" id="userPop" hidden><a href="#/app/configuracion" data-ic="settings">Configuración</a><a href="#/login" class="neg" data-ic="logout">Cerrar sesión</a></div>
+        </div>
+      </header>
+      <main class="rk-page" id="page" tabindex="-1"></main>
+    </div>
+  </div>
+  <div id="modalRoot"></div>
+  <div class="rk-notify" id="notify" role="status" aria-live="polite"></div>
+  <script src="../_shell/shell.js"></script>
+  <script src="icons.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#1f7a4c">
+    <title>Catálogo Web — Demo</title>
+    <link rel="stylesheet" href="../_shell/shell.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Réplica de templates/base.html (sin manifest/service worker: la demo no hace peticiones externas) -->
+    <header class="topbar">
+        <div class="contenedor topbar-contenido">
+            <div>
+                <p class="mini-titulo">Sistema de catálogo</p>
+                <h1>Catálogo de Productos</h1>
+            </div>
+            <nav class="menu-principal" id="menu" aria-label="Menú principal" hidden>
+                <a href="#/">Inicio</a>
+                <a href="#/categorias">Categorías</a>
+                <a href="#/logout">Salir</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenedor principal" id="app" aria-live="polite"></main>
+
+    <script src="../_shell/shell.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

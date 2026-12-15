@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Sistema de Cobranza — Demo</title>
+    <link rel="stylesheet" href="../_shell/shell.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Réplica de templates/base.html -->
+    <header class="topbar">
+        <div class="container topbar-inner">
+            <a href="#/" class="brand">Sistema de Cobranza</a>
+            <a href="#/logout" class="logout-link" id="logoutLink" hidden>Salir</a>
+        </div>
+    </header>
+
+    <main class="container" id="app" aria-live="polite"></main>
+
+    <script src="../_shell/shell.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
